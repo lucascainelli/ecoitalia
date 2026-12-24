@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ecoitalia Evolution | Pulizie, disinfestazioni e impianti anti-zanzare</title>
-<meta name="description" content="Pulizie civili e industriali, disinfestazioni e impianti anti-zanzare in Lombardia, Piemonte, Liguria e Veneto. Dal 1990. Preventivo gratuito.">
+<meta name="description" content="Pulizie civili e industriali, disinfestazioni e impianti anti-zanzare in Lombardia, Piemonte, Liguria e Veneto. Dal 1990. Chiedi un preventivo.">
 <link rel="canonical" href="https://ecoitaliaevolution.it/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://ecoitaliaevolution.it/">
 <meta property="og:title" content="Ecoitalia Evolution">
-<meta property="og:description" content="Pulizie, disinfestazioni e impianti anti-zanzare. Preventivo gratuito.">
+<meta property="og:description" content="Pulizie, disinfestazioni e impianti anti-zanzare. Chiedi un preventivo.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c0006a'/%3E%3Cpath d='M10 7h13v4.500H15v2.500h7v4h-7v2.500h8V25H10z' fill='%23fff'/%3E%3C/svg%3E">
 <script type="application/ld+json">
@@ -91,6 +91,9 @@ legend,label.campo{display:block;font-weight:700;margin-bottom:8px}
 .scelte label:hover span{border-color:var(--fuxia)}
 .scelte input:checked+span{background:var(--fuxia);border-color:var(--fuxia);color:#fff}
 .scelte input:focus-visible+span{outline:3px solid var(--fuxia);outline-offset:3px}
+.nota{font-weight:700}
+.nota span{display:none}
+form:has([value="Disinfestazione"]:checked) .nota span{display:block;margin-top:12px}
 form input:not([type=radio]),textarea{width:100%;min-height:52px;padding:12px 16px;border:2px solid #a98397;border-radius:10px;background:#fff;color:inherit;font:inherit}
 form input:not([type=radio]):focus,textarea:focus{border-color:var(--fuxia);outline:2px solid var(--fuxia);outline-offset:0}
 textarea{min-height:132px;resize:vertical;display:block}
@@ -182,7 +185,7 @@ footer p{font-size:1rem}
     </svg>
   </a>
   <a class="servizio cantina" href="#contatti" data-servizio="Disinfestazione">
-    <div class="dati"><h2>Disinfestazione</h2><p>Trattamenti contro insetti, roditori e altri parassiti.</p><span class="chiedi">Chiedi un preventivo</span></div>
+    <div class="dati"><h2>Disinfestazione</h2><p>Trattamenti contro insetti, roditori e altri parassiti. Sopralluogo a pagamento.</p><span class="chiedi">Chiedi un preventivo</span></div>
     <svg viewBox="0 0 360 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <path d="M0 116h360v90H0z" fill="#7d1c52"/><path d="M0 110h360v9H0z" fill="#e0649f"/>
       <path d="M226 206v-34a33 33 0 0166 0v34z" fill="#1c0210"/>
@@ -225,7 +228,7 @@ footer p{font-size:1rem}
     <p>Ecoitalia Evolution lavora per privati e aziende: pulizie professionali, disinfestazioni e protezione dalle zanzare. Un solo interlocutore per la casa, l'azienda e il giardino.</p>
   </div>
   <dl>
-    <div><dt>Preventivo gratuito</dt><dd>Senza impegno.</dd></div>
+    <div><dt>Preventivo gratuito</dt><dd>Senza impegno. Per la disinfestazione il sopralluogo è a pagamento.</dd></div>
     <div><dt>Tempi brevi</dt><dd>Interveniamo rapidamente.</dd></div>
     <div><dt>Personale certificato</dt><dd>Operatori formati e qualificati.</dd></div>
     <div><dt>Prodotti certificati</dt><dd>Insieme a tecnologie avanzate.</dd></div>
@@ -250,6 +253,7 @@ footer p{font-size:1rem}
         <label><input type="radio" name="servizio" value="Disinfestazione"><span>Disinfestazione</span></label>
         <label><input type="radio" name="servizio" value="Impianto anti-zanzare"><span>Impianto anti-zanzare</span></label>
       </div>
+      <p class="nota" role="status"><span>Per la disinfestazione il sopralluogo è a pagamento.</span></p>
     </fieldset>
     <div class="largo"><label class="campo" for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required></div>
     <div class="largo"><label class="campo" for="testo">Dove e cosa</label><textarea id="testo" name="testo" required placeholder="Per esempio: scale di un condominio a Clusone, 3 piani"></textarea></div>
