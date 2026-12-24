@@ -93,7 +93,7 @@ legend,label.campo{display:block;font-weight:700;margin-bottom:8px}
 .scelte input:focus-visible+span{outline:3px solid var(--fuxia);outline-offset:3px}
 .nota{font-weight:700}
 .nota span{display:none}
-form:has([value="Disinfestazione"]:checked) .nota span{display:block;margin-top:12px}
+form:has([value="Disinfestazione"]:checked) .paga,form:has([name=servizio]:checked):not(:has([value="Disinfestazione"]:checked)) .gratis{display:block;margin-top:12px}
 form input:not([type=radio]),textarea{width:100%;min-height:52px;padding:12px 16px;border:2px solid #a98397;border-radius:10px;background:#fff;color:inherit;font:inherit}
 form input:not([type=radio]):focus,textarea:focus{border-color:var(--fuxia);outline:2px solid var(--fuxia);outline-offset:0}
 textarea{min-height:132px;resize:vertical;display:block}
@@ -159,7 +159,7 @@ footer p{font-size:1rem}
 
 <section class="servizi" id="servizi" aria-label="Servizi">
   <a class="servizio casa" href="#contatti" data-servizio="Pulizie civili">
-    <div class="dati"><h2>Pulizie civili</h2><p>Abitazioni, condomini e spazi residenziali.</p><span class="chiedi">Chiedi un preventivo</span></div>
+    <div class="dati"><h2>Pulizie civili</h2><p>Abitazioni, condomini e spazi residenziali. Sopralluogo gratuito.</p><span class="chiedi">Chiedi un preventivo</span></div>
     <svg viewBox="0 0 360 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <defs><clipPath id="vetri"><path d="M136 46h26v32h-26zM172 46h26v32h-26zM208 46h26v32h-26zM136 94h26v32h-26zM172 94h26v32h-26zM208 94h26v32h-26zM136 142h26v32h-26zM208 142h26v32h-26z"/></clipPath></defs>
       <path d="M20 206v-62l40-32 40 32v62z" fill="#f3a9cd"/><path d="M12 150l48-39 48 39" fill="none" stroke="#c0006a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 206v-34h20v34z" fill="#4a0a2e"/>
@@ -173,7 +173,7 @@ footer p{font-size:1rem}
     </svg>
   </a>
   <a class="servizio capannone" href="#contatti" data-servizio="Pulizie industriali">
-    <div class="dati"><h2>Pulizie industriali</h2><p>Capannoni, magazzini, uffici e ambienti produttivi.</p><span class="chiedi">Chiedi un preventivo</span></div>
+    <div class="dati"><h2>Pulizie industriali</h2><p>Capannoni, magazzini, uffici e ambienti produttivi. Sopralluogo gratuito.</p><span class="chiedi">Chiedi un preventivo</span></div>
     <svg viewBox="0 0 360 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <path d="M30 206V88l75-40v40l75-40v40l75-40v40l75-40v158z" fill="#fff"/>
       <path d="M88 71v17H56zM163 71v17h-32zM238 71v17h-32zM313 71v17h-32z" fill="#e0649f"/>
@@ -205,7 +205,7 @@ footer p{font-size:1rem}
     </svg>
   </a>
   <a class="servizio giardino" href="#contatti" data-servizio="Impianto anti-zanzare">
-    <div class="dati"><h2>Impianti anti-zanzare</h2><p>Nebulizzazione per giardini, terrazze e aree esterne.</p><span class="chiedi">Chiedi un preventivo</span></div>
+    <div class="dati"><h2>Impianti anti-zanzare</h2><p>Nebulizzazione per giardini, terrazze e aree esterne. Sopralluogo gratuito.</p><span class="chiedi">Chiedi un preventivo</span></div>
     <svg viewBox="0 0 360 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <path d="M62 206v-80" stroke="#4a0a2e" stroke-width="10"/><circle cx="62" cy="92" r="46" fill="#3f8a52"/><circle cx="34" cy="122" r="26" fill="#3f8a52"/><circle cx="94" cy="122" r="25" fill="#3f8a52"/>
       <path d="M0 176q0-10 10-10h340q10 0 10 10v30H0z" fill="#2d6b3e"/>
@@ -228,7 +228,8 @@ footer p{font-size:1rem}
     <p>Ecoitalia Evolution lavora per privati e aziende: pulizie professionali, disinfestazioni e protezione dalle zanzare. Un solo interlocutore per la casa, l'azienda e il giardino.</p>
   </div>
   <dl>
-    <div><dt>Preventivo gratuito</dt><dd>Senza impegno. Per la disinfestazione il sopralluogo è a pagamento.</dd></div>
+    <div><dt>Preventivo gratuito</dt><dd>Senza impegno.</dd></div>
+    <div><dt>Sopralluogo gratuito</dt><dd>Per pulizie e impianti anti-zanzare. Per la disinfestazione è a pagamento.</dd></div>
     <div><dt>Tempi brevi</dt><dd>Interveniamo rapidamente.</dd></div>
     <div><dt>Personale certificato</dt><dd>Operatori formati e qualificati.</dd></div>
     <div><dt>Prodotti certificati</dt><dd>Insieme a tecnologie avanzate.</dd></div>
@@ -253,7 +254,7 @@ footer p{font-size:1rem}
         <label><input type="radio" name="servizio" value="Disinfestazione"><span>Disinfestazione</span></label>
         <label><input type="radio" name="servizio" value="Impianto anti-zanzare"><span>Impianto anti-zanzare</span></label>
       </div>
-      <p class="nota" role="status"><span>Per la disinfestazione il sopralluogo è a pagamento.</span></p>
+      <p class="nota" role="status"><span class="paga">Per la disinfestazione il sopralluogo è a pagamento.</span><span class="gratis">Il sopralluogo è gratuito.</span></p>
     </fieldset>
     <div class="largo"><label class="campo" for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required></div>
     <div class="largo"><label class="campo" for="testo">Dove e cosa</label><textarea id="testo" name="testo" required placeholder="Per esempio: scale di un condominio a Clusone, 3 piani"></textarea></div>
